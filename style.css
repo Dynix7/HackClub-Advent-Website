@@ -8,10 +8,27 @@ a {
 
 body {
     background-color: #0d0f1a;
-    color: #4f5fc4;
+    color: #eedbb8;
     font-size: 18px;
     font-family: 'DynaPuff', serif;
     text-align: center;
+}
+
+aside {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 175px;
+    height: 100vh;
+    background: #1d2854;
+    color: #eedbb8;
+    border-right: 4px solid #eedbb8;
+    padding: 24px 20px;
+    text-align: left;
+}
+
+aside h2 {
+    margin: 0 0 12px;
 }
 
 header h1,
