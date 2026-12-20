@@ -1,3 +1,4 @@
 # HackClub-Advent-Website
 Website Made For Hackclub Advent \
-For memories a few years ago
+Made in HTML and stylized using CSS\
+For memories with some friends a few years ago
