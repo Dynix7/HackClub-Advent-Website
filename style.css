@@ -183,3 +183,40 @@ figcaption {
 #bottom-drawer:hover {
     transform: translateY(48px);
 }
+
+#right-drawer {
+    top: 35px;
+    right: -32px;
+    width: 300px;
+    height: 290px;
+    padding: 20px 34px 20px 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#right-drawer blockquote {
+    margin: 0;
+    padding: 16px;
+    background: #cdba80;
+    color: #362307;
+    border-left: 5px solid #976123;
+    font-size: 1.1rem;
+    line-height: 1.4;
+    text-align: left;
+}
+
+#right-drawer blockquote p {
+    margin: 0 0 10px;
+}
+
+#right-drawer cite {
+    display: block;
+    font-size: 0.95rem;
+    font-style: italic;
+    text-align: right;
+}
+
+#right-drawer:hover {
+    transform: translateX(230px);
+}

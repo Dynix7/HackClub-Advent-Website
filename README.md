@@ -1,2 +1,2 @@
 # HackClub-Advent-Website
-Chill Site
+Website Made For Hackclub Advent 
