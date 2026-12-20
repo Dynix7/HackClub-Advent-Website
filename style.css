@@ -12,6 +12,8 @@ body {
     font-size: 18px;
     font-family: 'DynaPuff', serif;
     text-align: center;
+
+    padding: 6px 20px 6px 170px;
 }
 
 aside {
@@ -31,6 +33,18 @@ aside h2 {
     margin: 0 0 12px;
 }
 
+aside a {
+    display: block;
+    margin-top: 7px;
+    padding: 6px 8px;
+    color: #eedbb8;
+    font-weight: bold;
+    text-decoration: none; 
+}
+
+aside a:hover {
+    background-color:#76a6d0;
+}
 header h1,
 header p,
 footer p {
